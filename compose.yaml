@@ -1,0 +1,13 @@
+services:
+  live:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./config:/iptv-api/config
+      - ./output:/iptv-api/output
+    environment:
+      PLAYLIST_BASE_URL: "${PLAYLIST_BASE_URL:-http://127.0.0.1:8080}"
+      EXPOSE_ALL: "${EXPOSE_ALL:-0}"

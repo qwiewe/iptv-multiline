@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!overlay/
+!overlay/**
+!tests/
+!tests/**
+!examples/
+!examples/**
+!init.sh
+!LICENSE
+!README.md
